@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Will Drain’s developer portfolio
 
-## Getting Started
+[willdrain.dev](https://willdrain.dev) presents my client work, an independent reservation app and an ongoing experiment with AI answers grounded in customer reviews.
 
-First, run the development server:
+## Explore the work
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **[Tide & Table](https://github.com/WillDrain/restaurant-concept-demo)** — Follow a reservation from the guest form through server-side validation to PostgreSQL and the staff view.
+- **[King Sauce](https://www.king-sauce.com)** — Explore a production store finder and ordering flow for Grand Royal Foods.
+- **[Jones Pressure Washing](https://jonespressurewashnj.com)** — See the gallery, reviews and mobile contact flow for a South Jersey business.
+- **ReViewline** — Open the write-up on the portfolio to see how I test whether answers cite the right reviews.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How the portfolio works
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The site uses Next.js 16, React 19, TypeScript and Tailwind CSS 4. [app/page.tsx](app/page.tsx) defines the project list and renders the landing page. Each project has a title, short description and technology list, with optional links to a live site, source code or write-up.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The hero uses a local poster and a remote video served through CloudFront. The linked applications run separately.
 
-## Learn More
+## Run locally
 
-To learn more about Next.js, take a look at the following resources:
+Use Node.js 22 and npm. From the repository root, run `npm install`, then `npm run dev`. Open [localhost:3000](http://localhost:3000).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Before submitting changes, run `npm run lint` and `npm run build`. Check the project links, keyboard navigation and mobile layout in the browser.
